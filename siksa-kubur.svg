@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#7f1d1d" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="560" fill="url(#g2)" />
+  <rect x="155" y="120" width="90" height="150" rx="45" fill="none" stroke="#fca5a5" stroke-width="4" opacity="0.6" />
+  <text x="200" y="330" text-anchor="middle" fill="#f87171" font-family="Arial,sans-serif" font-size="20" font-weight="bold">HOROR PSIKOLOGIS</text>
+  <text x="200" y="375" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="34" font-weight="bold">SIKSA KUBUR</text>
+  <text x="200" y="480" text-anchor="middle" fill="#e4e4e7" font-family="Arial,sans-serif" font-size="15">17+ • SUARA DOLBY ATMOS</text>
+</svg>

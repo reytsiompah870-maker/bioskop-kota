@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="560" fill="url(#g3)" />
+  <circle cx="200" cy="190" r="70" fill="none" stroke="#94a3b8" stroke-width="3" opacity="0.45" />
+  <text x="200" y="315" text-anchor="middle" fill="#94a3b8" font-family="Arial,sans-serif" font-size="19" font-weight="bold">MISTERI &amp; HOROR</text>
+  <text x="200" y="358" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="30" font-weight="bold">PEMANDI JENAZAH</text>
+  <text x="200" y="480" text-anchor="middle" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="15">STUDIO 3 • REGULER</text>
+</svg>

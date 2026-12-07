@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8" />
+      <stop offset="100%" stop-color="#312e81" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="560" fill="url(#g4)" />
+  <text x="200" y="210" text-anchor="middle" fill="#93c5fd" font-family="Arial,sans-serif" font-size="20" font-weight="bold">DRAMA ROMANTIS</text>
+  <text x="200" y="260" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="32" font-weight="bold">CINTA DALAM</text>
+  <text x="200" y="302" text-anchor="middle" fill="#fde68a" font-family="Arial,sans-serif" font-size="32" font-weight="bold">LANGIT</text>
+  <text x="200" y="480" text-anchor="middle" fill="#dbeafe" font-family="Arial,sans-serif" font-size="15">SU • PREMIERE SCREEN</text>
+</svg>

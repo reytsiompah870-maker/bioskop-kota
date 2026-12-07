@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560">
+  <defs>
+    <linearGradient id="g5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b91c1c" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="560" fill="url(#g5)" />
+  <text x="200" y="205" text-anchor="middle" fill="#fde047" font-family="Arial,sans-serif" font-size="20" font-weight="bold">AKSI &amp; INSPIRASI</text>
+  <text x="200" y="255" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="31" font-weight="bold">GARUDA DI DADAKU</text>
+  <text x="200" y="295" text-anchor="middle" fill="#fca5a5" font-family="Arial,sans-serif" font-size="24" font-weight="bold">REVIVAL</text>
+  <text x="200" y="480" text-anchor="middle" fill="#fef08a" font-family="Arial,sans-serif" font-size="15">IMAX / LARGE FORMAT</text>
+</svg>

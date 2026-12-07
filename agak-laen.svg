@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e11d48" />
+      <stop offset="100%" stop-color="#450a0a" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="560" fill="url(#g1)" />
+  <circle cx="200" cy="210" r="95" fill="rgba(255,255,255,0.12)" />
+  <text x="200" y="195" text-anchor="middle" fill="#fde047" font-family="Arial,sans-serif" font-size="22" font-weight="bold">KOMEDI BOX OFFICE</text>
+  <text x="200" y="245" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="34" font-weight="bold">AGAK LAEN</text>
+  <text x="200" y="285" text-anchor="middle" fill="#fecdd3" font-family="Arial,sans-serif" font-size="24" font-weight="bold">MENYALA</text>
+  <rect x="75" y="450" width="250" height="44" rx="22" fill="#facc15" />
+  <text x="200" y="478" text-anchor="middle" fill="#111827" font-family="Arial,sans-serif" font-size="16" font-weight="bold">CINEMA XXI • 2D</text>
+</svg>

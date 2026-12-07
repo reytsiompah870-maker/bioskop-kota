@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560">
+  <rect width="400" height="560" fill="#1e293b" />
+  <rect x="35" y="35" width="330" height="490" rx="18" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="8 8" />
+  <text x="200" y="255" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="24" font-weight="bold">NOW SHOWING</text>
+  <text x="200" y="292" text-anchor="middle" fill="#94a3b8" font-family="Arial,sans-serif" font-size="16">CINEMA BOX OFFICE</text>
+</svg>
